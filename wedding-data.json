@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "savedAt": "2026-11-27T19:23:23.470Z",
+  "guests": {
+    "possible": 0,
+    "added": []
+  },
+  "budget": {
+    "hostina-min": null,
+    "hostina-max": null,
+    "ubytovanie-min": null,
+    "ubytovanie-max": null,
+    "dj-min": 600,
+    "dj-max": 1150,
+    "foto-min": null,
+    "foto-max": null,
+    "doprava-min": null,
+    "doprava-max": null,
+    "vino-min": null,
+    "vino-max": null,
+    "vyzdoba-min": null,
+    "vyzdoba-max": null,
+    "torta-min": null,
+    "torta-max": null,
+    "tanec-min": 120,
+    "tanec-max": 120
+  }
+}
